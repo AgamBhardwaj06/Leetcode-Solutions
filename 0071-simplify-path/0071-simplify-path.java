@@ -1,25 +1,25 @@
 class Solution {
     public String simplifyPath(String path) {
         Stack<String>st=new Stack<>();
-        String s[]=path.split("/");
+        String []s=path.split("/");
         for(int i=0;i<s.length;i++){
-            if(s[i].equals("..")){// if s[i] is .. then we have to move back to parent directory and if stack is empty we just continue
+            if(s[i].equals("..")){
                 if(!st.isEmpty()){
                     st.pop();
                 }
                 continue;
-            }
-            if(s[i].equals(".")||s[i].equals("")) continue; // as split will give some empty strings and if s[i] is . then we have to skip adding it to stack 
-            else{
-                st.push(s[i]); // else all other things are pushed to stack
+            }else if(s[i].equals(".")||s[i].equals("")){
+                continue;
+            }else{
+                st.push(s[i]);
             }
         }
-        if(st.isEmpty())return "/";
-
-        StringBuilder res=new StringBuilder();
-        for(String ans:st){
-            res.append("/").append(ans);
+        if(st.isEmpty()) return"/";
+        String res="";
+        for(String p:st){
+            res+="/";
+            res+=p;
         }
-        return res.toString();
+        return res;
     }
 }
