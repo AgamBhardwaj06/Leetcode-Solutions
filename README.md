@@ -4,11 +4,13 @@
 ## Array
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0621-task-scheduler) |
 | [1014-k-closest-points-to-origin](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1014-k-closest-points-to-origin) |
 | [1127-last-stone-weight](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1127-last-stone-weight) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0621-task-scheduler) |
 | [1014-k-closest-points-to-origin](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1014-k-closest-points-to-origin) |
 | [1127-last-stone-weight](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1127-last-stone-weight) |
 ## Math
@@ -26,6 +28,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0621-task-scheduler) |
 | [1014-k-closest-points-to-origin](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1014-k-closest-points-to-origin) |
 ## Quickselect
 |  |
@@ -35,4 +38,16 @@
 |  |
 | ------- |
 | [1014-k-closest-points-to-origin](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1014-k-closest-points-to-origin) |
+## Hash Table
+|  |
+| ------- |
+| [0621-task-scheduler](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0621-task-scheduler) |
+## Greedy
+|  |
+| ------- |
+| [0621-task-scheduler](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0621-task-scheduler) |
+## Counting
+|  |
+| ------- |
+| [0621-task-scheduler](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0621-task-scheduler) |
 <!---LeetCode Topics End-->
