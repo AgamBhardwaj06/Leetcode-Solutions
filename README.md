@@ -11,6 +11,7 @@
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0621-task-scheduler) |
+| [0778-reorganize-string](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0778-reorganize-string) |
 | [1014-k-closest-points-to-origin](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1014-k-closest-points-to-origin) |
 | [1127-last-stone-weight](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1127-last-stone-weight) |
 ## Math
@@ -29,6 +30,7 @@
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0621-task-scheduler) |
+| [0778-reorganize-string](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0778-reorganize-string) |
 | [1014-k-closest-points-to-origin](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1014-k-closest-points-to-origin) |
 ## Quickselect
 |  |
@@ -42,12 +44,19 @@
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0621-task-scheduler) |
+| [0778-reorganize-string](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0778-reorganize-string) |
 ## Greedy
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0621-task-scheduler) |
+| [0778-reorganize-string](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0778-reorganize-string) |
 ## Counting
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0621-task-scheduler) |
+| [0778-reorganize-string](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0778-reorganize-string) |
+## String
+|  |
+| ------- |
+| [0778-reorganize-string](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0778-reorganize-string) |
 <!---LeetCode Topics End-->
