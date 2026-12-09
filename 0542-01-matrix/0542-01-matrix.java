@@ -14,10 +14,10 @@ class Solution {
                 }
             }
         }
-        bfs(mat,res,visited,qu.peek()[0],qu.peek()[1],qu.peek()[2],qu);
+        bfs(mat,res,visited,qu);
         return res;
     }
-    public void bfs(int[][]mat ,int[][]res,boolean[][]visited,int row,int col,int dist, Queue<int[]>qu){
+    public void bfs(int[][]mat ,int[][]res,boolean[][]visited,Queue<int[]>qu){
 
         while(!qu.isEmpty()){
             int[]curr=qu.poll();
