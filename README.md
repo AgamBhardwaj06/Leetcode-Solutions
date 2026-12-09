@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0621-task-scheduler](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0621-task-scheduler) |
 | [0733-flood-fill](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [1014-k-closest-points-to-origin](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1014-k-closest-points-to-origin) |
@@ -72,6 +73,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [1036-rotting-oranges](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
@@ -88,6 +90,11 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [1036-rotting-oranges](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0542-01-matrix](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0542-01-matrix) |
 <!---LeetCode Topics End-->
