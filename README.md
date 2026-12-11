@@ -11,6 +11,7 @@
 | [0733-flood-fill](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [1014-k-closest-points-to-origin](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1014-k-closest-points-to-origin) |
 | [1036-rotting-oranges](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
+| [1073-number-of-enclaves](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1073-number-of-enclaves) |
 | [1127-last-stone-weight](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1127-last-stone-weight) |
 | [1876-map-of-highest-peak](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1876-map-of-highest-peak) |
 ## Heap (Priority Queue)
@@ -72,6 +73,7 @@
 | [0200-number-of-islands](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0733-flood-fill) |
+| [1073-number-of-enclaves](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1073-number-of-enclaves) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -81,6 +83,7 @@
 | [0547-number-of-provinces](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [1036-rotting-oranges](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
+| [1073-number-of-enclaves](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1073-number-of-enclaves) |
 | [1876-map-of-highest-peak](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1876-map-of-highest-peak) |
 ## Union-Find
 |  |
@@ -88,6 +91,7 @@
 | [0130-surrounded-regions](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
+| [1073-number-of-enclaves](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1073-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
@@ -100,6 +104,7 @@
 | [0542-01-matrix](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [1036-rotting-oranges](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
+| [1073-number-of-enclaves](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1073-number-of-enclaves) |
 | [1876-map-of-highest-peak](https://github.com/Overburn-06/Leetcode-Solutions/tree/master/1876-map-of-highest-peak) |
 ## Dynamic Programming
 |  |
